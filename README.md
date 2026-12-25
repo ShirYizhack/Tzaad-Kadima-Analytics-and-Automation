@@ -6,9 +6,11 @@ I developed Tzaad Kadima, an accessible event registration system for the **Jeru
 
 In a single-event pilot, registration averaged **2.51 minutes** across 21 completed WhatsApp sessions, **about 75% less time** than the estimated 10 minutes by phone.
 
-[**Watch Tzaad Kadima in action (MP4, \~90 seconds)**](Tzaad-Kadima-Service-Analytics-and-Process-Automation.mp4)
+## Project Overview
 
-[!\[Open the project video showing the WhatsApp menu and the dashboard in the staff portal](preview.png)](Tzaad-Kadima-Service-Analytics-and-Process-Automation.mp4)
+
+https://github.com/user-attachments/assets/971d0030-2ce5-4a0a-bc5b-7c4815cf3cd8
+
 
 ## My Contribution
 
